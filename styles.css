@@ -15,6 +15,7 @@ body {
                 radial-gradient(circle at 88% 14%, rgba(85, 97, 60, 0.14), transparent 28rem), 
                 linear-gradient(135deg, #f7efe0, #f3e7d1 42%, #eadcc6);
     color: var(--ink);
+
 }
 
 :root {
@@ -294,6 +295,19 @@ nav {
     border: 6px solid #8b7355;
     background: #f5f5f0;
     isolation: isolate;
+    visibility: hidden;
+    z-index: -1;
+    transition: visibility 1s, z-index 1s, box-shadow 0.5s ease;
+}
+
+.modal__open .modal {
+    z-index: 60;
+    box-shadow: 0 20px 80px 0 rgb(0, 0, 0, 0.55);
+    visibility: visible;
+}
+
+.modal__open .modal__about {
+    transform: translateX(0%);
 }
 
 .modal::before {
