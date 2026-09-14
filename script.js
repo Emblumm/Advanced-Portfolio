@@ -3,9 +3,16 @@
 // ZY1QPMhEcMi1vQIh3
 
 let isModalOpen = false;
+let contrastToggle = false;
 
 function toggleContrast() {
-    
+    contrastToggle = !contrastToggle;
+    if(contrastToggle) {
+        document.body.classList += " dark-theme";
+    }
+    else {
+        document.body.classList.remove("dark-theme");
+    }
 }
 
 function contact(event) {
