@@ -43,14 +43,14 @@
               >Projects</a
             >
           </li>
-          <li class="nav__link">
+          <li class="nav__link" onclick="toggleModal()">
             <a
               href="#"
               class="nav__link--anchor link__hover--effect link__hover--effect--black"
               >Contact</a
             >
           </li>
-          <li class="nav__link">
+          <li class="nav__link click" onclick="toggleContrast()">
             <i
               class="fa-solid fa-circle-half-stroke click"
               style="color: rgb(36, 36, 36)"
@@ -68,7 +68,7 @@
             <span class="highlight"><b>Frontend Developer</b></span> passionate
             about creating engaging user experiences.
             <br />
-            Here's a bit more <span class="highlight"><b>about me</b></span
+            Here's a bit more <span class="highlight click" onclick="toggleModal()"><b>about me</b></span
             >.
           </p>
           <div class="social__list">
@@ -157,6 +157,7 @@
           </div>
         </div>
         <div class="modal__half modal__contact">
+          <i class="fa-solid fa-xmark modal__exit click" style="color: rgb(97, 86, 72);" onclick="toggleModal()"></i>
           <h3 class="modal__title modal__title--contact">Let's have a chat!</h3>
           <h3 class="modal__sub-title modal__sub-title--contact">I'm always open to discussing new opportunities.</h3>
           <form id="contact__form" onsubmit="contact(event)">
@@ -178,11 +179,9 @@
             <span class="writing-loading">✍️</span>
           </div>
           <div class="modal__overlay modal__overlay--success">
-            <!-- Success message --> Your message has been sent! <br />
-            I'll get back to you as soon as possible.
+            Your message has been tucked away safely between the pages. I'll get back to you soon! 📬
           </div>
         </div>
-        <i class="fas fa-times modal__exit click"></i>
       </div>
     </section>
     <section id="projects">
