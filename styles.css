@@ -233,6 +233,8 @@ a {
     position: absolute;
     bottom: 32px;
     right: 40px;
+    position: fixed;
+    z-index: 999;
 }
 
 .scroll {
@@ -742,6 +744,7 @@ footer {
 
 .shape {
     position: fixed;
+    z-index: -2;
     width: 30px;
     height: 30px;
 }
@@ -789,4 +792,183 @@ footer {
 .shape--8 {
     top: 80vh;
     left: 80vw;
+}
+
+@media (max-width: 768px) {
+    .modal {
+        width: min(94vw, 620px);
+        height: auto;
+        max-height: calc(100vh - 2rem);
+        max-height: calc(100dvh - 2rem);
+        flex-direction: column;
+        overflow-y: auto;
+    }
+
+    .modal__half {
+        width: 100%;
+        flex: 0 0 auto;
+        padding: 28px 40px;
+    }
+
+    .modal__about {
+        justify-content: flex-start;
+    }
+
+    .modal__half::before {
+        left: 20px;
+    }
+
+    .modal__contact::after {
+        left: 0;
+        right: 0;
+        top: 0;
+        bottom: auto;
+        width: auto;
+        height: 3px;
+    }
+
+    .modal__para {
+        margin-top: 14px;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+}
+
+@media (max-width: 500px) {
+    .nav__link:first-child {
+        display: none;
+    }
+
+    .modal {
+        width: calc(100vw - 20px);
+        max-height: calc(100dvh - 20px);
+        border-width: 4px;
+        border-radius: 14px;
+    }
+
+    .input {
+        height: 32px;
+    }
+
+    textarea {
+        field-sizing: content;
+        resize: none;
+    }
+
+    .modal__half {
+        padding: 22px 24px;
+    }
+
+    .modal__title {
+        font-size: 23px;
+    }
+
+    .modal__para {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .modal__language {
+        padding: 8px;
+        margin-top: 16px;
+        width: 25%;
+    }
+
+    .language__name {
+        padding-top: 4px;
+    }
+
+    .modal__title {
+        margin: 0;
+    }
+
+    .modal__sub-title--about, .modal__title {
+        text-align: center;
+    }
+
+    .modal__sub-title--contact {
+        display: none;
+    }
+
+    .form__item {
+        margin-bottom: 14px;
+    }
+
+    .form__submit {
+        width: 100%;
+        max-width: none;
+        font-size: 17px;
+    }
+
+    .modal__overlay--success {
+        font-size: clamp(24px, 7vw, 36px);
+        padding: 20px;
+    }
+
+    .modal__exit {
+        top: 12px;
+        right: 14px;
+        font-size: 24px;
+    }
+
+    .shape {
+        display: none;
+    }
+
+    .project__description {
+        left: 0;
+        padding: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .project__description--sub-title {
+        margin-bottom: 8px;
+    }
+
+    .project__description--para {
+        display: none;
+    }
+
+    .project__description--link {
+        align-items: center;
+    }
+
+    .title {
+        font-size: 80px;
+        padding: 4px;
+    }
+
+    .header__para {
+        padding: 12px;
+        font-size: 20px;
+    }
+
+    .social__list {
+        padding: 12px;
+    }
+
+    .mail__btn {
+        position: fixed;
+        z-index: 999;
+    }
+
+    .section__title {
+        font-size: 36px;
+    }
+
+    .project__description--title {
+        font-size: 26px;
+        text-align: center;
+
+    }
+
+    .project__description {
+        display: flex;
+        flex-direction: column;
+        left: auto;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
 }
